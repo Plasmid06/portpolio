@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>포트폴리오</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 네비게이션 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Portfolio</div>
+            <ul class="nav-menu">
+                <li><a href="#about" class="nav-link">소개</a></li>
+                <li><a href="#projects" class="nav-link">프로젝트</a></li>
+                <li><a href="#contact" class="nav-link">연락처</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 히어로 섹션 -->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">UX Designer</h1>
+            <p class="hero-subtitle">사용자 경험을 중심으로 생각하는 디자이너입니다</p>
+        </div>
+    </section>
+
+    <!-- 소개 섹션 -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="https://picsum.photos/600/800?random=2" alt="About Image">
+                </div>
+                <div class="about-text">
+                    <h2 class="section-title-left">소개</h2>
+                    <p class="about-description">
+                        저는 사용자 경험을 최우선으로 생각하는 UX 디자이너입니다. 
+                        사용자의 니즈를 깊이 이해하고, 이를 바탕으로 직관적이고 아름다운 인터페이스를 만드는 것을 좋아합니다.
+                    </p>
+                    <p class="about-description">
+                        다양한 프로젝트를 통해 사용자 중심의 디자인 방법론을 실천해왔으며, 
+                        지속적인 학습과 성장을 통해 더 나은 경험을 제공하고자 합니다.
+                    </p>
+                    <div class="skills">
+                        <span class="skill-item">UI/UX Design</span>
+                        <span class="skill-item">User Research</span>
+                        <span class="skill-item">Prototyping</span>
+                        <span class="skill-item">Figma</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 프로젝트 섹션 -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">프로젝트</h2>
+            <div class="projects-gallery">
+                <div class="project-item">
+                    <div class="project-image">
+                        <img src="https://picsum.photos/600/400?random=3" alt="Project 1">
+                    </div>
+                    <div class="project-overlay">
+                        <h3 class="project-title">프로젝트 1</h3>
+                        <p class="project-category">UI/UX Design</p>
+                    </div>
+                </div>
+                <div class="project-item">
+                    <div class="project-image">
+                        <img src="https://picsum.photos/600/400?random=4" alt="Project 2">
+                    </div>
+                    <div class="project-overlay">
+                        <h3 class="project-title">프로젝트 2</h3>
+                        <p class="project-category">User Research</p>
+                    </div>
+                </div>
+                <div class="project-item">
+                    <div class="project-image">
+                        <img src="https://picsum.photos/600/400?random=5" alt="Project 3">
+                    </div>
+                    <div class="project-overlay">
+                        <h3 class="project-title">프로젝트 3</h3>
+                        <p class="project-category">Prototyping</p>
+                    </div>
+                </div>
+                <div class="project-item">
+                    <div class="project-image">
+                        <img src="https://picsum.photos/600/400?random=7" alt="Project 4">
+                    </div>
+                    <div class="project-overlay">
+                        <h3 class="project-title">프로젝트 4</h3>
+                        <p class="project-category">UI/UX Design</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 연락처 섹션 -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">연락처</h2>
+            <div class="contact-content">
+                <p class="contact-description">
+                    프로젝트나 협업에 관심이 있으시다면 언제든지 연락주세요.
+                </p>
+                <form class="form">
+                    <div class="form-group">
+                        <input type="text" placeholder="이름" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="이메일" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="메시지" rows="6" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-button">보내기</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 푸터 -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 포트폴리오. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
